@@ -220,6 +220,72 @@
     .section{padding:130px 0}
     .school-question-title{margin-top:28px}
 
+    .estonia-correspondence{position:relative;left:50%;width:100vw;margin:0;overflow:hidden;
+      transform:translateX(-50%);background:var(--editorial-ivory);color:var(--ink);
+      border-top:1px solid rgba(8,8,8,.12);border-bottom:1px solid rgba(8,8,8,.12)}
+    .estonia-correspondence-inner{width:min(1120px,calc(100% - 64px));margin:0 auto;padding:clamp(72px,7vw,112px) 0}
+    .estonia-correspondence-layout{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);
+      column-gap:clamp(56px,8vw,112px);align-items:center}
+    .estonia-correspondence-editorial{max-width:560px}
+    .estonia-correspondence-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:30px;
+      color:var(--muted);font-family:var(--mono);font-size:10px;line-height:1.4;
+      letter-spacing:.1em;text-transform:uppercase}
+    .estonia-correspondence-eyebrow:before{width:30px;height:1px;background:currentColor;content:""}
+    .estonia-correspondence-flag{width:28px;height:17px;margin-left:4px;display:grid;grid-template-rows:repeat(3,1fr);
+      flex:0 0 auto;overflow:hidden;border:1px solid rgba(8,8,8,.12);background:#fff}
+    .estonia-correspondence-flag span:nth-child(1){background:#0072ce}
+    .estonia-correspondence-flag span:nth-child(2){background:#111}
+    .estonia-correspondence-flag span:nth-child(3){background:#fff}
+    .estonia-correspondence-heading{max-width:560px;font-family:var(--serif);
+      font-size:clamp(48px,5.1vw,68px);font-weight:400;line-height:.99;letter-spacing:-.048em}
+    .estonia-correspondence-heading-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+    .estonia-correspondence-heading-line-inner{display:block;transform:none;
+      transition:transform .95s cubic-bezier(.2,.7,.2,1)}
+    .estonia-correspondence-body{max-width:520px;margin-top:28px}
+    .estonia-correspondence-body p{color:var(--graphite);font-size:16px;line-height:1.76}
+    .estonia-correspondence-closing{max-width:480px;margin-top:34px;padding-top:20px;
+      border-top:1px solid rgba(8,8,8,.18);font-family:var(--serif);
+      font-size:clamp(24px,2.3vw,31px);font-weight:400;line-height:1.2;letter-spacing:-.02em}
+    .estonia-correspondence-preview{justify-self:end;width:min(100%,360px);margin:0}
+    .estonia-correspondence-document-link{display:block;padding:9px;border:1px solid rgba(8,8,8,.16);
+      background:rgba(255,255,255,.38);text-decoration:none;transition:
+      transform .7s cubic-bezier(.2,.7,.2,1),border-color .7s ease,box-shadow .7s ease}
+    .estonia-correspondence-document-link img{width:100%;height:auto;max-height:520px;object-fit:contain;
+      transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+    .estonia-correspondence-document-link:hover{transform:translateY(-3px);border-color:rgba(8,8,8,.38);
+      box-shadow:0 14px 32px rgba(8,8,8,.08)}
+    .estonia-correspondence-document-link:hover img{transform:scale(1.012)}
+    .estonia-correspondence-document-link:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+    .estonia-correspondence-caption{margin:14px 0 0;padding:0 2px;color:var(--graphite);
+      font-size:12px;line-height:1.55}
+    .estonia-correspondence-caption span{display:block;color:var(--muted);font-size:11px}
+    .estonia-correspondence-action{display:inline-flex;align-items:center;gap:12px;margin-top:18px;
+      min-height:44px;color:var(--ink);font-family:var(--mono);font-size:10px;font-weight:500;
+      line-height:1.4;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+      border-bottom:1px solid rgba(8,8,8,.55);transition:border-color .35s ease}
+    .estonia-correspondence-action span:last-child{font-family:var(--sans);font-size:15px;
+      transition:transform .35s ease}
+    .estonia-correspondence-action:hover{border-color:var(--ink)}
+    .estonia-correspondence-action:hover span:last-child{transform:translate(2px,-2px)}
+    .estonia-correspondence-action:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+    .estonia-correspondence-accuracy{max-width:360px;margin:16px 0 0;color:var(--muted);
+      font-size:10px;line-height:1.6}
+    .estonia-correspondence-reveal{opacity:1;transform:none;
+      transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+    .estonia-correspondence-pending .estonia-correspondence-reveal{opacity:0;transform:translateY(12px)}
+    .estonia-correspondence-pending .estonia-correspondence-heading-line-inner{
+      transform:translateY(112%);transition:none}
+    .estonia-correspondence-visible .estonia-correspondence-identifier{transition-delay:.06s}
+    .estonia-correspondence-visible .estonia-correspondence-heading-line:nth-child(1) .estonia-correspondence-heading-line-inner{transition-delay:.18s}
+    .estonia-correspondence-visible .estonia-correspondence-heading-line:nth-child(2) .estonia-correspondence-heading-line-inner{transition-delay:.32s}
+    .estonia-correspondence-visible .estonia-correspondence-heading-line:nth-child(3) .estonia-correspondence-heading-line-inner{transition-delay:.44s}
+    .estonia-correspondence-visible .estonia-correspondence-heading-line:nth-child(4) .estonia-correspondence-heading-line-inner{transition-delay:.57s}
+    .estonia-correspondence-visible .estonia-correspondence-body{transition-delay:.72s}
+    .estonia-correspondence-visible .estonia-correspondence-closing{transition-delay:.86s}
+    .estonia-correspondence-visible .estonia-correspondence-preview{transition-delay:1.04s}
+    .estonia-correspondence-visible .estonia-correspondence-reveal{opacity:1;transform:none}
+    .estonia-correspondence-visible .estonia-correspondence-heading-line-inner{transform:none}
+
     .section-label{color:var(--muted);font-size:11px}
     .school-question{background:var(--warm-white);border-top:1px solid var(--light-line);border-bottom:1px solid var(--light-line)}
     .school-question-grid{display:grid;grid-template-columns:.68fr 1.32fr;gap:90px}
@@ -386,6 +452,19 @@
       .position-grid{gap:36px}.position h2{font-size:64px}.position-copy p{font-size:17px}
       .closing{min-height:560px}.closing h2{font-size:60px}.closing p{font-size:16px}
       .footer-inner{align-items:flex-start;gap:24px;flex-direction:column}
+      .estonia-correspondence-inner{width:min(100% - 48px,1120px);padding:76px 0}
+      .estonia-correspondence-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+        column-gap:clamp(32px,5vw,56px)}
+      .estonia-correspondence-heading{font-size:clamp(44px,6vw,58px)}
+      .estonia-correspondence-preview{width:min(100%,320px)}
+      .estonia-correspondence-document-link img{max-height:470px}
+    }
+    @media(max-width:680px){
+      .estonia-correspondence-inner{width:calc(100% - 40px);padding:68px 0}
+      .estonia-correspondence-layout{grid-template-columns:1fr;row-gap:42px}
+      .estonia-correspondence-editorial{max-width:560px}
+      .estonia-correspondence-preview{justify-self:start;width:min(100%,360px)}
+      .estonia-correspondence-document-link img{max-height:none}
     }
     @media(max-width:520px){
       .container{width:calc(100% - 32px)}
@@ -397,6 +476,15 @@
       .academic-slide-copy h3{margin-top:12px;font-size:36px}
       .academic-slide-theme{margin-top:18px}
       .academic-slide .conversation-button img{max-height:58svh}
+      .estonia-correspondence-inner{width:calc(100% - 32px);padding:64px 0 68px}
+      .estonia-correspondence-eyebrow{margin-bottom:24px}
+      .estonia-correspondence-heading{font-size:clamp(38px,10.4vw,46px);line-height:1}
+      .estonia-correspondence-body{margin-top:24px}
+      .estonia-correspondence-body p{font-size:15px}
+      .estonia-correspondence-closing{margin-top:32px;font-size:26px}
+      .estonia-correspondence-layout{row-gap:42px}
+      .estonia-correspondence-preview{width:min(100%,340px)}
+      .estonia-correspondence-document-link img{max-height:none}
       .conversation-exhibition-head{padding:72px 16px 40px}
       .conversation-editorial-opening{grid-template-columns:1fr;gap:26px;margin-top:32px}
       .conversation-editorial-title{max-width:600px;font-size:clamp(42px,10.5vw,56px);line-height:1}
@@ -430,6 +518,14 @@
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       .reveal,.js-reveal .reveal{opacity:1;transform:none;transition:none}
+      .estonia-correspondence-reveal,.estonia-correspondence-pending .estonia-correspondence-reveal,
+      .estonia-correspondence-pending .estonia-correspondence-heading-line-inner{
+        opacity:1;transform:none;transition:none
+      }
+      .estonia-correspondence-document-link,.estonia-correspondence-document-link img,
+      .estonia-correspondence-action,.estonia-correspondence-action span:last-child{
+        transition:none
+      }
       .institution-track,.conversation-track{width:100%;animation:none}
       .institution-sequence{display:grid;width:100%;grid-template-columns:repeat(4,minmax(0,1fr));
         gap:16px;padding:14px 0 12px}
@@ -737,6 +833,54 @@
       </div>
     </section>
 
+    <section class="estonia-correspondence" id="estonia-correspondence" aria-labelledby="estoniaCorrespondenceTitle">
+      <div class="estonia-correspondence-inner">
+        <div class="estonia-correspondence-layout">
+          <div class="estonia-correspondence-editorial">
+            <div class="estonia-correspondence-eyebrow estonia-correspondence-reveal estonia-correspondence-identifier">
+              A QUESTION BEYOND BORDERS
+              <span class="estonia-correspondence-flag" role="img" aria-label="Flag of Estonia">
+                <span></span><span></span><span></span>
+              </span>
+            </div>
+            <h2 class="estonia-correspondence-heading" id="estoniaCorrespondenceTitle">
+              <span class="estonia-correspondence-heading-line"><span class="estonia-correspondence-heading-line-inner">What should</span></span>
+              <span class="estonia-correspondence-heading-line"><span class="estonia-correspondence-heading-line-inner">education</span></span>
+              <span class="estonia-correspondence-heading-line"><span class="estonia-correspondence-heading-line-inner">preserve in the</span></span>
+              <span class="estonia-correspondence-heading-line"><span class="estonia-correspondence-heading-line-inner">age of AI?</span></span>
+            </h2>
+            <div class="estonia-correspondence-body estonia-correspondence-reveal">
+              <p>Pathfinder raised a concern about independent thinking in AI-era education with Estonia’s Ministry of Education and Research. In its written response, the Ministry emphasised the importance of students’ own reasoning, questioning, discussion and critical evaluation of AI-generated information.</p>
+            </div>
+            <p class="estonia-correspondence-closing estonia-correspondence-reveal">Technology will keep changing. The need to think independently will not.</p>
+          </div>
+
+          <figure class="estonia-correspondence-preview estonia-correspondence-reveal">
+            <a class="estonia-correspondence-document-link"
+               href="images/An%20answer%20about%20protecting%20independent%20thinking%20in%20AI-era%20education.pdf"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Open the original Estonia Ministry letter PDF">
+              <img src="images/Screenshot%202026-12-14%20192929.png"
+                   alt="Original written response from Estonia’s Ministry of Education and Research"
+                   width="551" height="787">
+            </a>
+            <figcaption class="estonia-correspondence-caption">
+              Ministry of Education and Research
+              <span>Republic of Estonia</span>
+              <span>Official written response · 10 November 2026</span>
+            </figcaption>
+            <a class="estonia-correspondence-action"
+               href="images/An%20answer%20about%20protecting%20independent%20thinking%20in%20AI-era%20education.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <span>READ THE ORIGINAL LETTER</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <p class="estonia-correspondence-accuracy">Written correspondence in response to Pathfinder’s inquiry. It does not constitute an endorsement or institutional partnership.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="section school-question" id="schools">
       <div class="container school-question-grid reveal">
         <div>
@@ -922,6 +1066,30 @@
   </div>
 
   <script>
+    (() => {
+      const section = document.querySelector('.estonia-correspondence');
+      if (!section) return;
+
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        section.classList.add('estonia-correspondence-visible');
+        return;
+      }
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            section.classList.add('estonia-correspondence-visible');
+            section.classList.remove('estonia-correspondence-pending');
+            observer.unobserve(section);
+          }
+        });
+      }, {threshold:.12});
+
+      section.classList.add('estonia-correspondence-pending');
+      observer.observe(section);
+    })();
+
     const revealElements = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const revealObserver = new IntersectionObserver(entries => {
